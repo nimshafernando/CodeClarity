@@ -1,0 +1,5 @@
+node_modules/
+.vscode-devhost-userdata/
+.vscode-devhost-userdata-clean/
+.vscode-devhost-userdata-clean-2/
+codeclarity-*.vsix

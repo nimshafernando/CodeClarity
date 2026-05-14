@@ -1,0 +1,53 @@
+{
+  "name": "codeclarity",
+  "displayName": "CodeClarity",
+  "publisher": "codeclarity-dev",
+  "version": "0.1.0",
+  "description": "Real-time code readability analysis with AI-powered semantic validation. Analyzes naming quality, comment accuracy, logic alignment, and consistency.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codeclarity/vscode-extension"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Linters",
+    "Education"
+  ],
+  "activationEvents": [
+    "onLanguage:python",
+    "onLanguage:javascript",
+    "onLanguage:typescript",
+    "onLanguage:java",
+    "onLanguage:c",
+    "onLanguage:cpp",
+    "onLanguage:php",
+    "onCommand:codeclarity.showDashboard",
+    "onCommand:codeclarity.analyseNow"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codeclarity.showDashboard",
+        "title": "CodeClarity: Show Readability Dashboard"
+      },
+      {
+        "command": "codeclarity.analyseNow",
+        "title": "CodeClarity: Analyse Now"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
+
